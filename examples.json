@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Fully Supported",
+        "reference": "Returns are accepted within 30 days. A receipt is required.",
+        "answer": "Returns are accepted within 30 days. A receipt is required.",
+        "expected": [
+            "supported",
+            "supported"
+        ]
+    },
+    {
+        "name": "Unsupported",
+        "reference": "Standard delivery takes 5 business days.",
+        "answer": "Standard delivery takes 2 business days. Express delivery is free.",
+        "expected": [
+            "unsupported",
+            "unsupported"
+        ]
+    },
+    {
+        "name": "Mixed",
+        "reference": "Orders can be cancelled before dispatch. Shipping fees are non-refundable.",
+        "answer": "Orders can be cancelled before dispatch. Shipping fees are refundable.",
+        "expected": [
+            "supported",
+            "unsupported"
+        ]
+    }
+]

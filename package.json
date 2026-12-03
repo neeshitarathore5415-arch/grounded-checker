@@ -1,0 +1,11 @@
+{
+  "name": "grounded-checker",
+  "version": "1.0.0",
+  "description": "A deterministic checker for AI-generated claims",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
